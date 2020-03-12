@@ -12,7 +12,7 @@ Note that [`hardware_interface::VelocityJointInterface`](http://docs.ros.org/mel
 
 ### Setup for Gazebo
 
-Refer to this [gazebo tutorial](http://gazebosim.org/tutorials?tut=ros_control). Although this tutorial is helpful you should be aware that it was written for gazebo version 1.9 some parts are not up to date. 
+Refer to this [gazebo tutorial](http://gazebosim.org/tutorials?tut=ros_control). Although this tutorial is helpful you should be aware that it was written for gazebo version 1.9 and some parts are not up to date. 
 
 ### Setup using real Hardware
 
