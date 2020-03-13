@@ -10,6 +10,10 @@ The data of the received velocity twist message is split and then sent on the tw
 
 Note that [`hardware_interface::VelocityJointInterface`](http://docs.ros.org/melodic/api/hardware_interface/html/c++/classhardware__interface_1_1VelocityJointInterface.html) inherits from [`hardware_interface::JointCommandInterface`](http://docs.ros.org/melodic/api/hardware_interface/html/c++/classhardware__interface_1_1JointCommandInterface.html) which allows both reading joint state and commanding [effort|velocity|position]-based joints (see this [answer](https://answers.ros.org/question/209619/differences-between-hardware-interfaces/?answer=209636#post-id-209636)).
 
+### Requirements
+
+As with all controllers of ROS control, a description of the robot is required as urdf/xacro.
+
 ### Setup for Gazebo
 
 Refer to this [gazebo tutorial](http://gazebosim.org/tutorials?tut=ros_control). Although this tutorial is helpful you should be aware that it was written for gazebo version 1.9 and some parts are not up to date. 
