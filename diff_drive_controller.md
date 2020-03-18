@@ -22,3 +22,9 @@ Refer to this [gazebo tutorial](http://gazebosim.org/tutorials?tut=ros_control).
 ### Setup using real Hardware
 
 Requires you to write your own robot class inheriting from `hardware_interface::RobotHW` and implement the `read()` and `write()` methods. For an example see [ros_control_boilerplate](https://github.com/PickNikRobotics/ros_control_boilerplate).
+The sensors would be the encoders and the actuators would (most likely) be velocity controlled motors.
+
+There are generally two 'types' (no official distinctions, merely suggestions) of `hardware_interface` implementations (see [this answer](https://answers.ros.org/question/266162/how-to-utilise-diff_drive_controller-package-in-my-robot/?answer=266172#post-id-266172)):
+
+- those that use ROS msgs to communicate with nodes that implement the actual interface to the hardware
+- those that do not use ROS msgs, but some other means (direct register access, a UDP/TCP connection, etc)
